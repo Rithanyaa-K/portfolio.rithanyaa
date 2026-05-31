@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rithanyaa Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+}
+
+/* HOME PAGE */
+
+#home{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+#home h1{
+    font-size:60px;
+}
+
+#home h2{
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    width:80%;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    width:220px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:#2563eb;
+}
+
+/* DETAILS PAGE */
+
+#details{
+    display:none;
+    min-height:100vh;
+    padding:50px;
+}
+
+.detail-box{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:15px;
+    max-width:900px;
+    margin:auto;
+}
+
+.detail-box h1{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+
+<section id="home">
+
+<h1>RITHANYAA K</h1>
+
+<h2>B.Sc Artificial Intelligence & Data Science</h2>
+
+<div class="menu">
+
+<div class="card" onclick="showContent('education')">
+📚 Education
+</div>
+
+<div class="card" onclick="showContent('skills')">
+💻 Technical Skills
+</div>
+
+<div class="card" onclick="showContent('project')">
+🚀 Project
+</div>
+
+<div class="card" onclick="showContent('achievement')">
+🏆 Achievements
+</div>
+
+<div class="card" onclick="showContent('certification')">
+📜 Certifications
+</div>
+
+<div class="card" onclick="showContent('softskills')">
+🤝 Soft Skills
+</div>
+
+<div class="card" onclick="showContent('hobbies')">
+🎨 Hobbies
+</div>
+
+<div class="card" onclick="showContent('languages')">
+🌍 Languages
+</div>
+
+</div>
+
+</section>
+
+<!-- DETAILS PAGE -->
+
+<section id="details">
+
+<div class="detail-box">
+
+<h1 id="title"></h1>
+
+<p id="content"></p>
+
+<button onclick="goHome()">⬅ Back</button>
+
+</div>
+
+</section>
+
+<script>
+
+function showContent(type){
+
+document.getElementById("home").style.display="none";
+document.getElementById("details").style.display="block";
+
+let title="";
+let content="";
+
+if(type==="education"){
+title="Education";
+content=`
+B.Sc Artificial Intelligence and Data Science<br><br>
+KPR College of Arts Science and Research, Coimbatore<br>
+2024 - Present<br><br>
+
+HSC<br>
+Kongu Vellallar Matric Hr. Sec. School, Tirupur<br>
+2022 - 2024<br><br>
+
+SSLC<br>
+Kongu Vellallar Matric Hr. Sec. School, Tirupur
+`;
+}
+
+else if(type==="skills"){
+title="Technical Skills";
+content=`
+• Python Programming<br>
+• Data Structures<br>
+• SQL Basics<br>
+• Generative AI
+`;
+}
+
+else if(type==="project"){
+title="Project";
+content=`
+Smart Public Grievance Priority System<br><br>
+
+Developed a web application using Python, Flask, HTML, CSS, JavaScript and MySQL.
+
+Uses Naive Bayes Algorithm to classify complaints and assign priorities (High, Medium, Low).
+
+Features include complaint tracking, dashboard and reports.
+`;
+}
+
+else if(type==="achievement"){
+title="Achievements";
+content=`
+• Best Paper Award - National Conference 2026<br><br>
+
+• Department Proficiency Award<br><br>
+
+• Published Book Chapter on AI-Driven Smart IoT Systems
+`;
+}
+
+else if(type==="certification"){
+title="Certifications";
+content=`
+• PGDIT - Grade A<br>
+• NPTEL Learning Analytics Tools<br>
+• Generative AI Workshop<br>
+• Full Stack Development MasterClass<br>
+• Bharatiya Antariksh Hackathon 2025
+`;
+}
+
+else if(type==="softskills"){
+title="Soft Skills";
+content=`
+• Communication<br>
+• Teamwork<br>
+• Time Management
+`;
+}
+
+else if(type==="hobbies"){
+title="Hobbies";
+content=`
+• Painting<br>
+• Traveling<br>
+• Listening to Music
+`;
+}
+
+else if(type==="languages"){
+title="Languages";
+content=`
+• Tamil - Native<br>
+• English - Professional<br>
+• Hindi - Elementary
+`;
+}
+
+document.getElementById("title").innerHTML=title;
+document.getElementById("content").innerHTML=content;
+
+}
+
+function goHome(){
+document.getElementById("details").style.display="none";
+document.getElementById("home").style.display="flex";
+}
+
+</script>
+
+</body>
+</html>

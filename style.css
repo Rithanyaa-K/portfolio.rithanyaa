@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+    background:
+    linear-gradient(135deg,#050816,#0f172a,#1e293b);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* HOME PAGE */
+
+#home{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+#home h1{
+    font-size:4rem;
+    letter-spacing:3px;
+    text-shadow:0 0 20px #38bdf8;
+}
+
+#home h2{
+    margin-top:10px;
+    color:#94a3b8;
+    margin-bottom:50px;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    width:90%;
+    max-width:1000px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #38bdf8;
+    border-color:#38bdf8;
+}
+
+.card h3{
+    font-size:1.2rem;
+}
+
+/* DETAILS PAGE */
+
+#details{
+    display:none;
+    min-height:100vh;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.detail-box{
+    width:90%;
+    max-width:900px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:40px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 0 30px rgba(0,0,0,.4);
+}
+
+.detail-box h1{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.detail-box p{
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#38bdf8;
+    color:#000;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #38bdf8;
+}
